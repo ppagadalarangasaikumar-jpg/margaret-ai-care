@@ -1,0 +1,6 @@
+{
+  "name": "Margaret",
+  "description": "Person-centred care communication simulator with Gemini 3.5 Flash-Lite, adaptive trust tracking, distress pausing, Web Speech API, and structured feedback.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
