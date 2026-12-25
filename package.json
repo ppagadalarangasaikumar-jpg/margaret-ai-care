@@ -1,14 +1,18 @@
 {
-  "name": "react-example",
+  "name": "margaret-care-communication-simulator",
+  "version": "1.0.0",
   "private": true,
-  "version": "0.0.0",
+  "description": "A voice-enabled AI training prototype for respectful, consent-led aged-care communication.",
   "type": "module",
+  "engines": {
+    "node": ">=22.12.0"
+  },
   "scripts": {
     "dev": "tsx server.ts",
     "build": "vite build",
     "start": "tsx server.ts",
     "preview": "vite preview",
-    "clean": "rm -rf dist server.js",
+    "clean": "node -e \"for (const p of ['dist', 'server.js']) require('node:fs').rmSync(p, { recursive: true, force: true })\"",
     "lint": "tsc --noEmit"
   },
   "dependencies": {
